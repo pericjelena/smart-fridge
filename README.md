@@ -67,7 +67,7 @@ performance and lightweight queries.*
 
 ## Screenshots
 
-|              Visual Fridge Layout               |          Inventory & Expiry Status           |                Weekly Meal Planner                |           Waste Analytics            |
+|              Visual Fridge Layout               |          Inventory           |                Weekly Meal Planner                |           Waste Analytics            |
 |:-----------------------------------------------:|:--------------------------------------------:|:-------------------------------------------------:|:------------------------------------:|
 | ![Visual Fridge](screenshots/fridge_visual.jpg) | ![Inventory](screenshots/inventory_list.jpg) | ![Weekly Planner](screenshots/weekly_planner.jpg) | ![Statistics](screenshots/stats.jpg) |
 
