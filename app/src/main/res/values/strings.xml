@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SmartFridge</string>
+    <string-array name="units_array">
+        <item>kom</item>
+        <item>g</item>
+        <item>kg</item>
+        <item>ml</item>
+        <item>L</item>
+    </string-array>
+</resources>

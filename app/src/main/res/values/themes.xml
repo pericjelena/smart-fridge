@@ -1,0 +1,82 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SmartFridge" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Glavne plave i zelene boje -->
+        <item name="colorPrimary">@color/stardew_wood</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/stardew_wood_light</item>
+        <item name="colorSecondary">@color/stardew_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Pozadina, kartice i tekst -->
+        <item name="android:windowBackground">@color/stardew_parchment</item>
+        <item name="colorSurface">@color/stardew_card</item>
+        <item name="colorSurfaceVariant">@color/stardew_card</item>
+        <item name="colorSurfaceContainerLow">@color/stardew_card</item>
+        <item name="colorSurfaceContainer">@color/stardew_card</item>
+        <item name="colorSurfaceContainerHigh">@color/stardew_card</item>
+        <item name="colorSurfaceContainerHighest">@color/stardew_card</item>
+        <item name="colorOnSurface">@color/stardew_ink</item>
+        <item name="android:textColorPrimary">@color/stardew_ink</item>
+        <item name="android:textColorSecondary">@color/stardew_ink_soft</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/stardew_wood_dark</item>
+
+        <!-- Globalni Stardew pixel font -->
+        <item name="android:fontFamily">@font/stardew_font</item>
+        <item name="fontFamily">@font/stardew_font</item>
+
+        <!-- Forsiranje fonta za Čipove, Tabove i Hamburger meni -->
+        <item name="chipStyle">@style/Widget.SmartFridge.Chip</item>
+        <item name="tabStyle">@style/Widget.SmartFridge.TabLayout</item>
+        <item name="navigationViewStyle">@style/Widget.SmartFridge.NavigationView</item>
+    </style>
+
+    <!-- 1. Font za stavke u Hamburger meniju -->
+    <style name="TextAppearance.SmartFridge.NavItem" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/stardew_font</item>
+        <item name="fontFamily">@font/stardew_font</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.SmartFridge.NavigationView" parent="Widget.Material3.NavigationView">
+        <item name="itemTextAppearance">@style/TextAppearance.SmartFridge.NavItem</item>
+    </style>
+
+    <!-- 2. Font za Čipove (sekcije hrane, dani u nedelji, frižideri) -->
+    <style name="TextAppearance.SmartFridge.Chip" parent="TextAppearance.MaterialComponents.Chip">
+        <item name="android:fontFamily">@font/stardew_font</item>
+        <item name="fontFamily">@font/stardew_font</item>
+    </style>
+
+    <style name="Widget.SmartFridge.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textAppearance">@style/TextAppearance.SmartFridge.Chip</item>
+    </style>
+
+    <!-- 3. Font za Tabove (Katalog: Proizvodi / Sekcije) -->
+    <style name="TextAppearance.SmartFridge.Tab" parent="TextAppearance.Design.Tab">
+        <item name="android:fontFamily">@font/stardew_font</item>
+        <item name="fontFamily">@font/stardew_font</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.SmartFridge.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="tabTextAppearance">@style/TextAppearance.SmartFridge.Tab</item>
+    </style>
+
+    <!-- Standardni Android font za Hamburger meni -->
+    <style name="TextAppearance.SmartFridge.NavItem.Standard" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Tema sa standardnim (čitljivim) Android fontom -->
+    <style name="Theme.SmartFridge.Standard" parent="Theme.SmartFridge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="chipStyle">@style/Widget.MaterialComponents.Chip.Choice</item>
+        <item name="tabStyle">@style/Widget.Material3.TabLayout</item>
+        <item name="navigationViewStyle">@style/Widget.Material3.NavigationView</item>
+    </style>
+</resources>

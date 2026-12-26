@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stardew Valley paleta -->
+    <!-- Glavna plava paleta (#0288D1) -->
+    <color name="stardew_wood_dark">#01579B</color>   <!-- Tamnija plava (status bar) -->
+    <color name="stardew_wood">#0288D1</color>        <!-- Tvoja glavna plava (toolbar, dugmići, meni) -->
+    <color name="stardew_wood_light">#81D4FA</color>  <!-- Svetloplava za akcente -->
+
+    <color name="stardew_parchment">#FDF5E2</color>
+    <color name="stardew_card">#FFF9EC</color>
+    <color name="stardew_ink">#3E2723</color>
+    <color name="stardew_ink_soft">#6D4C41</color>
+
+    <color name="stardew_green">#5CA941</color>
+    <color name="stardew_orange">#E68A2E</color>
+    <color name="stardew_red">#D64545</color>
+    <color name="stardew_ice">#5BA4CF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

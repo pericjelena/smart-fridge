@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tamnije nijanse tvoje plave palete (#0288D1) -->
+    <color name="stardew_wood_dark">#002F54</color>   <!-- Status bar -->
+    <color name="stardew_wood">#026AA7</color>        <!-- Toolbar, dugmići, zaglavlje menija -->
+    <color name="stardew_wood_light">#1B3A4E</color>  <!-- Tamnoplavi akcenti -->
+
+    <!-- Tamna pozadina, kartice i svetao tekst -->
+    <color name="stardew_parchment">#121A21</color>   <!-- Pozadina ekrana i menija -->
+    <color name="stardew_card">#1C2732</color>        <!-- Pozadina kartica -->
+    <color name="stardew_ink">#EAF2F8</color>         <!-- Glavni tekst -->
+    <color name="stardew_ink_soft">#A5B8C8</color>    <!-- Sporedni tekst -->
+
+    <!-- Semafor i akcenti prilagođeni tamnoj pozadini -->
+    <color name="stardew_green">#66BB6A</color>
+    <color name="stardew_orange">#FFA726</color>
+    <color name="stardew_red">#EF5350</color>
+    <color name="stardew_ice">#4FC3F7</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

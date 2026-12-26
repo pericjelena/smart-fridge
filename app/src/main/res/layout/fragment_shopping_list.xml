@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Brza pretraga kataloga -->
+        <Button
+            android:id="@+id/btnSearchCatalog"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:gravity="start|center_vertical"
+            android:text="Pretraži katalog ili dodaj novi proizvod..."
+            android:textAllCaps="false" />
+
+        <!-- Poruka kada je spisak prazan -->
+        <TextView
+            android:id="@+id/tvEmptyShopping"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="Lista za kupovinu je prazna.\nKliknite + ili pretragu da dodate namirnice."
+            android:textColor="#777777"
+            android:textSize="15sp"
+            android:visibility="gone" />
+
+        <!-- Lista stavki za kupovinu (2 kolone u landscape, 1 u portrait) -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerShopping"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="8dp"
+            android:clipToPadding="false"
+            android:paddingBottom="72dp" />
+
+        <!-- Akciono dugme: pojavljuje se čim je bar 1 stavka štiklirana -->
+        <Button
+            android:id="@+id/btnMoveToFridge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Prebaci kupljeno u frižider (0)"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddShoppingItem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:contentDescription="Dodaj na listu"
+        android:src="@android:drawable/ic_input_add" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

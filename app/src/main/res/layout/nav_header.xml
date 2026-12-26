@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="184dp"
+    android:background="@color/stardew_wood"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Ako si nacrtala bg_nav_header.png, zameni gornju liniju sa:
+         android:background="@drawable/bg_nav_header" -->
+
+    <ImageView
+        android:id="@+id/ivNavHeaderLogo"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:contentDescription="Smart Fridge logo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_header_logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Smart Fridge"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNavHeaderStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Učitavanje zaliha..."
+        android:textColor="#E1F5FE"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tvNavHeaderShopping"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Za kupovinu: 0 stavki"
+        android:textColor="#C8F0B6"
+        android:textSize="13sp" />
+
+</LinearLayout>
